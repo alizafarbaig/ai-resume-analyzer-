@@ -1,0 +1,11 @@
+Ali Zafar
+
+Skills:
+Python
+SQL
+Git
+Data Analysis
+
+Projects:
+Student Management System
+AI Chatbot
